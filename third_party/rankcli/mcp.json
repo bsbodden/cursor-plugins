@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rankcli": {
+      "type": "http",
+      "url": "https://mcp.rankcli.dev/mcp/free",
+      "placement": "server"
+    }
+  }
+}
